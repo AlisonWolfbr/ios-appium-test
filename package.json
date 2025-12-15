@@ -1,0 +1,13 @@
+{
+  "name": "ios-appium-tests",
+  "version": "1.0.0",
+  "scripts": {
+    "test:sauce": "wdio config/ios.sauce.conf.js"
+  },
+  "devDependencies": {
+    "webdriverio": "^9.0.0",
+    "@wdio/cli": "^9.0.0",
+    "@wdio/mocha-framework": "^9.0.0",
+    "appium": "^2.0.0"
+  }
+}
